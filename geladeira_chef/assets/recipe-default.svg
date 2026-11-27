@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-label="Ilustração de prato para receita FRIGGO">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#E7EEF5"/><stop offset="1" stop-color="#F2E8D9"/></linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#F7F4EB"/></linearGradient>
+  </defs>
+  <rect width="800" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="400" cy="210" r="145" fill="#D9C9AE" opacity=".42"/>
+  <circle cx="400" cy="196" r="132" fill="url(#plate)" stroke="#fff" stroke-width="8"/>
+  <circle cx="400" cy="196" r="96" fill="#E9E1D2"/>
+  <path d="M346 212c18-38 44-52 71-41 18 8 26 27 38 28 12 1 25-14 43-8 20 7 27 29 17 48-15 29-53 45-99 42-45-3-83-27-70-69Z" fill="#9BAF7B"/>
+  <circle cx="369" cy="183" r="17" fill="#C77758"/><circle cx="425" cy="224" r="20" fill="#D49A57"/><circle cx="466" cy="183" r="14" fill="#C77758"/>
+  <path d="M368 183l16-15m41 56 18-13m23-28 13-10" stroke="#F7F4EB" stroke-width="5" stroke-linecap="round"/>
+  <path d="M322 114c20-20 43-29 70-31" fill="none" stroke="#7C96BF" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  <circle cx="322" cy="114" r="5" fill="#7C96BF"/>
+</svg>

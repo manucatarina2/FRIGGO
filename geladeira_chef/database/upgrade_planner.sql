@@ -1,0 +1,28 @@
+USE friggo;
+
+CREATE TABLE IF NOT EXISTS planejamento_refeicoes (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ usuario_id INT UNSIGNED NOT NULL,
+ receita_id INT UNSIGNED NOT NULL,
+ data_refeicao DATE NOT NULL,
+ periodo ENUM('cafe_manha','almoco','jantar') NOT NULL,
+ criado_em TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ CONSTRAINT fk_plano_usuario FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE,
+ CONSTRAINT fk_plano_receita FOREIGN KEY (receita_id) REFERENCES receitas(id) ON DELETE CASCADE,
+ UNIQUE KEY uq_plano_slot (usuario_id,data_refeicao,periodo),
+ INDEX idx_plano_semana (usuario_id,data_refeicao)
+) ENGINE=InnoDB;
+
+CREATE TABLE IF NOT EXISTS lista_compras (
+ id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+ usuario_id INT UNSIGNED NOT NULL,
+ semana_inicio DATE NOT NULL,
+ nome_ingrediente VARCHAR(120) NOT NULL,
+ quantidade DECIMAL(10,2) NOT NULL DEFAULT 1,
+ unidade VARCHAR(20) NOT NULL DEFAULT 'un',
+ comprado TINYINT(1) NOT NULL DEFAULT 0,
+ atualizado_em TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+ CONSTRAINT fk_compras_usuario FOREIGN KEY (usuario_id) REFERENCES usuarios(id) ON DELETE CASCADE,
+ UNIQUE KEY uq_compras_item (usuario_id,semana_inicio,nome_ingrediente,unidade),
+ INDEX idx_compras_semana (usuario_id,semana_inicio,comprado)
+) ENGINE=InnoDB;

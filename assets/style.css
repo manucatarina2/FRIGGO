@@ -1,0 +1,273 @@
+
+:root {
+    --off-white: #F3F3E9;
+    --azul-claro: #BCE5FF;
+    --branco: #FFFFFF;
+    --texto: #30343B;
+    --texto-secundario: #777D85;
+    --borda: #E1E5E8;
+}
+
+body {
+    background-color: var(--off-white);
+    color: var(--texto);
+}
+
+.topbar {
+    background-color: var(--branco);
+    border-bottom: 1px solid var(--borda);
+}
+
+.brand-mark {
+    background-color: var(--azul-claro);
+    color: var(--texto);
+}
+
+.nav a {
+    color: var(--texto);
+}
+
+.nav a:hover {
+    color: #6A9FC2;
+}
+
+.nav .nav-cta {
+    background-color: var(--azul-claro);
+    color: var(--texto);
+}
+
+.main-wrap {
+    background-color: var(--off-white);
+}
+
+.card,
+.panel,
+.painel,
+.form-card,
+.food-card,
+.recipe-card,
+.stat-card {
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+}
+
+button,
+.btn,
+.button,
+.btn-primary {
+    background-color: var(--azul-claro);
+    color: var(--texto);
+    border: none;
+}
+
+button:hover,
+.btn:hover,
+.button:hover,
+.btn-primary:hover {
+    background-color: #A5D9F8;
+}
+
+input,
+select,
+textarea {
+    background-color: var(--branco);
+    border: 1px solid var(--borda);
+    color: var(--texto);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--azul-claro);
+    border-color: #9CCFEB;
+}
+
+h1,
+h2,
+h3,
+p {
+    color: var(--texto);
+}
+
+.hero,
+.hero-content {
+    background-color: var(--off-white);
+}
+
+.badge,
+.tag,
+.status {
+    background-color: var(--azul-claro);
+    color: var(--texto);
+}
+
+
+.footer {
+    background-color: var(--branco);
+    border-top: 1px solid var(--borda);
+    color: var(--texto-secundario);
+}
+
+table {
+    background-color: var(--branco);
+}
+
+th {
+    background-color: var(--azul-claro);
+    color: var(--texto);
+}
+
+td {
+    border-bottom: 1px solid var(--borda);
+}
+
+@media (max-width: 768px) {
+    .nav.show {
+        background-color: var(--branco);
+    }
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.brand-logo {
+    width: 165px;
+    height: 80px;
+    object-fit: contain;
+    display: block;
+}
+
+.brand-footer .brand-logo {
+    width: 150px;
+    height: 75px;
+}
+
+@media (max-width: 768px) {
+    .brand-logo {
+        width: 130px;
+        height: 65px;
+    }
+}
+
+/* IDENTIDADE VISUAL - GELADEIRA CHEF */
+
+:root {
+    --azul: #147DC4;
+    --dourado: #E3C295;
+    --creme: #FCF6E7;
+    --branco: #FFFFFF;
+    --texto: #30343B;
+    --texto-secundario: #777777;
+    --borda: #E9DFCE;
+}
+
+body {
+    background: var(--creme);
+    color: var(--texto);
+}
+
+.topbar {
+    background: var(--branco);
+    border-bottom: 1px solid var(--borda);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+}
+
+.brand-logo {
+    width: 175px;
+    height: 78px;
+    object-fit: contain;
+}
+
+.brand-footer .brand-logo {
+    width: 155px;
+    height: 70px;
+}
+
+.nav a {
+    color: var(--texto);
+}
+
+.nav a:hover {
+    color: var(--azul);
+}
+
+.nav .nav-cta,
+button,
+.btn,
+.btn-primary {
+    background: var(--azul);
+    color: var(--branco);
+    border: none;
+}
+
+button:hover,
+.btn:hover,
+.btn-primary:hover,
+.nav .nav-cta:hover {
+    background: #1069A7;
+}
+
+.main-wrap {
+    background: var(--creme);
+}
+
+.card,
+.panel,
+.form-card,
+.food-card,
+.recipe-card,
+.stat-card {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+}
+
+input,
+select,
+textarea {
+    background: var(--branco);
+    border: 1px solid var(--borda);
+    color: var(--texto);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid var(--azul);
+}
+
+h1, h2, h3 {
+    color: var(--azul);
+}
+
+.badge,
+.tag {
+    background: var(--dourado);
+    color: var(--texto);
+}
+
+.footer {
+    background: var(--branco);
+    border-top: 1px solid var(--borda);
+}
+
+.alert.success {
+    background: #E8F4E9;
+}
+
+@media (max-width: 768px) {
+    .brand-logo {
+        width: 135px;
+        height: 65px;
+    }
+
+    .nav.show {
+        background: var(--branco);
+    }
+}
